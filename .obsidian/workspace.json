@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "64d4a280218d72b9",
+    "type": "split",
+    "children": [
+      {
+        "id": "160d8028d086f3f4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c6d76eed1d8af193",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "db3274ce331b0bee",
+    "type": "split",
+    "children": [
+      {
+        "id": "456a6c33158d4571",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5ed388d214cd8075",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "9da2fc7c02fff6b3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "811679dee17a96f3",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "bcd4c45e3afed692",
+    "type": "split",
+    "children": [
+      {
+        "id": "ecc9507316df71b1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9cb0c9eb8d0a8a4d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "117a36ab4a91f5cb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "c9266bbd744c10ee",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7a78363dff2cbe9e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "752d19afe61ccaaf",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "c6d76eed1d8af193",
+  "lastOpenFiles": [
+    "create a link.md",
+    "AI_Employee_Project/Vault/Dashboard.md",
+    "AI_Employee_Project/venv/Lib/site-packages/pip/_vendor/platformdirs/__pycache__/api.cpython-312.pyc",
+    "AI_Employee_Project/venv/Lib/site-packages/google_api_python_client-2.190.0.dist-info/REQUESTED",
+    "AI_Employee_Project/venv/Lib/site-packages/google_api_python_client-2.190.0.dist-info/INSTALLER",
+    "AI_Employee_Project/venv/Lib/site-packages/googleapiclient/discovery_cache/__pycache__/__init__.cpython-312.pyc",
+    "AI_Employee_Project/venv/Lib/site-packages/googleapiclient/discovery_cache/__pycache__/file_cache.cpython-312.pyc",
+    "AI_Employee_Project/venv/Lib/site-packages/googleapiclient/discovery_cache/__pycache__/base.cpython-312.pyc",
+    "AI_Employee_Project/venv/Lib/site-packages/googleapiclient/discovery_cache/__pycache__/appengine_memcache.cpython-312.pyc",
+    "AI_Employee_Project/venv/Lib/site-packages/googleapiclient/discovery_cache/__pycache__",
+    "AI_Employee_Project/venv/Lib/site-packages/googleapiclient/__pycache__/__init__.cpython-312.pyc",
+    "AI_Employee_Project/venv/Lib/site-packages/googleapiclient/__pycache__/_helpers.cpython-312.pyc",
+    "AI_Employee_Project/venv/Lib/site-packages/pyparsing/ai/best_practices.md",
+    "AI_Employee_Project/venv/Lib/site-packages/starlette-0.52.1.dist-info/licenses/LICENSE.md",
+    "AI_Employee_Project/venv/Lib/site-packages/uvicorn-0.40.0.dist-info/licenses/LICENSE.md",
+    "AI_Employee_Project/venv/Lib/site-packages/idna-3.11.dist-info/licenses/LICENSE.md",
+    "AI_Employee_Project/TESTING_GUIDE.md",
+    "AI_Employee_Project/Vault/Briefings/Briefing_20260216_005650.md",
+    "AI_Employee_Project/Vault/Needs_Action/Test_Workflow_20260216_005319.md",
+    "AI_Employee_Project/Vault/Needs_Action/Research_AI_Tools.md",
+    "AI_Employee_Project/Vault/Needs_Action/Build_Auth_System.md",
+    "AI_Employee_Project/Vault/Briefings/Briefing_20260215_224652.md",
+    "Untitled.md",
+    "AI_Employee_Project/Vault/Done/PLAN_Build_Auth_System.md",
+    "AI_Employee_Project/Vault/Approved/PLAN_Build_Auth_System.md",
+    "AI_Employee_Project/Vault/Pending_Approval/PLAN_Build_Auth_System.md",
+    "AI_Employee_Project/Vault/Plans/PLAN_Build_Auth_System.md",
+    "AI_Employee_Project/Vault/Plans/PLAN_Test_Workflow_20260216_005319.md",
+    "AI_Employee_Project/Vault/Done/PLAN_Test_Workflow_20260216_005319.md",
+    "AI_Employee_Project/Vault/Approved/PLAN_Test_Workflow_20260216_005319.md",
+    "AI_Employee_Project/Vault/Pending_Approval/PLAN_Test_Workflow_20260216_005319.md",
+    "AI_Employee_Project/orchestrator.py.md",
+    "AI_Employee_Project/Vault/Needs_Action/Research_Task.md",
+    "AI_Employee_Project/Vault/Needs_Action/test.md.md",
+    "AI_Employee_Project/Vault/Needs_Action/task1.txt.md",
+    "AI_Employee_Project/README.md.md",
+    "AI_Employee_Project/Vault/Untitled.canvas"
+  ]
+}
